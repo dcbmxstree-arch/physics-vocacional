@@ -1,0 +1,826 @@
+{
+  "meta": {
+    "modulo": "CONTROL",
+    "version_banco": "2.0",
+    "descripcion": "Banco de ítems de control psicométrico corregido. Elimina ítems de consistencia invertida en escalas Likert de interés (RIASEC/CHASIDE) que generaban ambigüedad de interpretación. Conserva: (1) ítems trampa de atención, (2) ítems de deseabilidad social con escala 1=Nunca…5=Siempre, (3) pares de consistencia objetiva en DAT.",
+    "fecha_creacion": "2026-04-10",
+    "autoria": "Instituto Physics, Quito, Ecuador",
+    "derechos": "Uso interno institucional. Ítems originales.",
+    "total_items": 31,
+    "distribucion_tipos": {
+      "trampa": 11,
+      "deseabilidad_social": 12,
+      "consistencia_DAT": 8
+    },
+    "items_por_aplicacion": 8,
+    "logica_alertas": {
+      "descripcion": "Sistema de puntuación de validez — versión corregida sin pares Likert invertidos",
+      "cambios_v2": [
+        "Eliminados ítems de consistencia invertida en RIASEC y CHASIDE (ambigüedad de escala)",
+        "Eliminado CTRL_TRAP_002 (instrucción artificial confusa)",
+        "Consistencia interna Likert se mide estadísticamente con alfa de Cronbach en Colab",
+        "Pares de consistencia conservados solo en módulos DAT (respuesta objetiva)"
+      ],
+      "umbrales": {
+        "VALIDA": {
+          "rango": "0-4 pts",
+          "accion": "Interpretación normal"
+        },
+        "CAUTELOSA": {
+          "rango": "5-10 pts",
+          "accion": "Interpretar con precaución. Anotar en informe"
+        },
+        "INVALIDA": {
+          "rango": "11+ pts",
+          "accion": "Recomendar re-aplicación"
+        }
+      },
+      "pesos": {
+        "trampa_fallada": 2,
+        "par_consistencia_DAT_fallado": 2,
+        "deseabilidad_social_alta": 1,
+        "respuesta_muy_rapida": 0.5,
+        "patron_lineal_15_consecutivos": 3
+      },
+      "nota_consistencia_likert": "La consistencia interna de RIASEC y CHASIDE ya NO se mide con ítems invertidos. Se calcula con alfa de Cronbach sobre los datos acumulados del piloto en el notebook de Colab. Con 50+ evaluaciones se obtiene un alfa confiable por escala."
+    },
+    "plan_insercion": {
+      "total_items_control": 31,
+      "distribucion": {
+        "trampa": 11,
+        "deseabilidad_social": 12,
+        "consistencia_DAT": 8
+      },
+      "por_modulo": {
+        "RIASEC": [
+          "CTRL_TRAP_001",
+          "CTRL_DS_001",
+          "CTRL_DS_003",
+          "CTRL_DS_005",
+          "CTRL_DS_007",
+          "CTRL_DS_009",
+          "CTRL_DS_011"
+        ],
+        "CHASIDE": [
+          "CTRL_TRAP_006",
+          "CTRL_DS_002",
+          "CTRL_DS_004",
+          "CTRL_DS_006",
+          "CTRL_DS_008",
+          "CTRL_DS_010",
+          "CTRL_DS_012"
+        ],
+        "DAT_verbal": [
+          "CTRL_TRAP_004",
+          "CTRL_TRAP_008",
+          "CTRL_TRAP_012",
+          "CTRL_CONS_VR_005A",
+          "CTRL_CONS_VR_005B"
+        ],
+        "DAT_numerico": [
+          "CTRL_TRAP_003",
+          "CTRL_TRAP_005",
+          "CTRL_TRAP_009",
+          "CTRL_TRAP_011",
+          "CTRL_CONS_NR_006A",
+          "CTRL_CONS_NR_006B"
+        ],
+        "DAT_abstracto": [
+          "CTRL_TRAP_007",
+          "CTRL_CONS_AR_007A",
+          "CTRL_CONS_AR_007B"
+        ],
+        "DAT_espacial": [
+          "CTRL_TRAP_010",
+          "CTRL_CONS_SR_008A",
+          "CTRL_CONS_SR_008B"
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "CTRL_TRAP_001",
+      "tipo_control": "trampa",
+      "subtipo": "categoria_obvia",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "De las siguientes opciones, ¿cuál es un color?",
+      "opciones": {
+        "A": "Mesa",
+        "B": "Azul",
+        "C": "Correr",
+        "D": "Libro"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_verificacion",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Categoría obvia. Cualquier estudiante atento responde B."
+    },
+    {
+      "id": "CTRL_TRAP_003",
+      "tipo_control": "trampa",
+      "subtipo": "logica_obvia",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Si tienes 5 manzanas y no te comes ninguna ni recibes más, ¿cuántas manzanas tienes?",
+      "opciones": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 4000,
+      "visible_como": "item_normal_DAT_numerico",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Lógica elemental: sin operación = mismo resultado."
+    },
+    {
+      "id": "CTRL_TRAP_004",
+      "tipo_control": "trampa",
+      "subtipo": "categoria_obvia",
+      "modulo_insercion": "DAT_verbal",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "¿Cuál de estas palabras es un animal?",
+      "opciones": {
+        "A": "Silla",
+        "B": "Perro",
+        "C": "Ventana",
+        "D": "Lápiz"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_DAT_verbal",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Clasificación categórica obvia."
+    },
+    {
+      "id": "CTRL_TRAP_005",
+      "tipo_control": "trampa",
+      "subtipo": "aritmetica_trivial",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "mitad_modulo",
+      "formato": "opcion_multiple",
+      "texto": "¿Cuánto es 2 + 2?",
+      "opciones": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_DAT_numerico",
+      "umbral_alerta": "fallo_indica_respuesta_completamente_aleatoria_suma_2",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Aritmética trivial. Fallo = alerta máxima."
+    },
+    {
+      "id": "CTRL_TRAP_006",
+      "tipo_control": "trampa",
+      "subtipo": "instruccion_embedded",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "likert_5_especial",
+      "texto": "Esta es una pregunta de verificación. Por favor selecciona la opción '4 — Frecuentemente me interesaría' para confirmar que estás leyendo correctamente las instrucciones.",
+      "opciones_respuesta": {
+        "1": "Nunca me interesaría",
+        "2": "Pocas veces me interesaría",
+        "3": "A veces me interesaría",
+        "4": "Frecuentemente me interesaría",
+        "5": "Siempre me interesaría"
+      },
+      "respuesta_correcta": "4",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_verificacion_explicito",
+      "umbral_alerta": "fallo_indica_no_lectura_instrucciones_suma_2",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Instrucción directa y explícita. Prueba de lectura."
+    },
+    {
+      "id": "CTRL_TRAP_007",
+      "tipo_control": "trampa",
+      "subtipo": "patron_visual_obvio",
+      "modulo_insercion": "DAT_abstracto",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Serie: ○ ○ ○ ○ ___ ¿Qué figura sigue en esta serie de círculos idénticos?",
+      "opciones": {
+        "A": "Cuadrado",
+        "B": "Triángulo",
+        "C": "Círculo",
+        "D": "Rombo"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_DAT_abstracto",
+      "umbral_alerta": "fallo_indica_inatención_suma_2",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Serie completamente uniforme. Patrón trivial."
+    },
+    {
+      "id": "CTRL_TRAP_008",
+      "tipo_control": "trampa",
+      "subtipo": "sentido_comun",
+      "modulo_insercion": "DAT_verbal",
+      "posicion_recomendada": "mitad_modulo",
+      "formato": "opcion_multiple",
+      "texto": "¿Qué necesita una planta para crecer?",
+      "opciones": {
+        "A": "Oscuridad total y hielo",
+        "B": "Luz, agua y nutrientes",
+        "C": "Solo aire frío",
+        "D": "Solo música clásica"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 4000,
+      "visible_como": "item_normal_DAT_verbal",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Conocimiento de sentido común. Distractores absurdos intencionales."
+    },
+    {
+      "id": "CTRL_TRAP_009",
+      "tipo_control": "trampa",
+      "subtipo": "aritmetica_contextual",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "final_modulo",
+      "formato": "opcion_multiple",
+      "texto": "Un estudiante tiene 0 deudas y no adquiere ninguna nueva. ¿Cuántas deudas tiene al final?",
+      "opciones": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "Depende"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 4000,
+      "visible_como": "item_normal_DAT_numerico",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Lógica trivial. Cero + cero = cero."
+    },
+    {
+      "id": "CTRL_TRAP_010",
+      "tipo_control": "trampa",
+      "subtipo": "orientacion_espacial_obvia",
+      "modulo_insercion": "DAT_espacial",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Si estás mirando hacia el norte y giras completamente (360 grados), ¿hacia dónde miras al terminar?",
+      "opciones": {
+        "A": "Sur",
+        "B": "Este",
+        "C": "Oeste",
+        "D": "Norte"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 4000,
+      "visible_como": "item_normal_DAT_espacial",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Rotación completa = posición inicial."
+    },
+    {
+      "id": "CTRL_TRAP_011",
+      "tipo_control": "trampa",
+      "subtipo": "lectura_numerica",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "opcion_multiple",
+      "texto": "¿Cuál de estos números es mayor que 100?",
+      "opciones": {
+        "A": "45",
+        "B": "99",
+        "C": "150",
+        "D": "88"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_DAT_numerico",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Comparación numérica trivial."
+    },
+    {
+      "id": "CTRL_TRAP_012",
+      "tipo_control": "trampa",
+      "subtipo": "sinonimo_obvio",
+      "modulo_insercion": "DAT_verbal",
+      "posicion_recomendada": "final_modulo",
+      "formato": "opcion_multiple",
+      "texto": "¿Cuál de estas palabras significa lo mismo que FELIZ?",
+      "opciones": {
+        "A": "Triste",
+        "B": "Enojado",
+        "C": "Contento",
+        "D": "Asustado"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_DAT_verbal",
+      "umbral_alerta": "fallo_suma_2_puntos_sospecha",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Sinónimo de uso cotidiano. Distractores son claramente antónimos."
+    },
+    {
+      "id": "CTRL_DS_001",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_moral",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre digo la verdad en todas las situaciones, sin ninguna excepción.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "2-3",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Afirmación absolutista. Nadie es perfecto. Respuesta 5 es socialmente deseable pero poco realista."
+    },
+    {
+      "id": "CTRL_DS_002",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_academica",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre me esfuerzo al máximo en todas mis tareas escolares, sin importar si me gustan o no.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "3-4",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Afirmación de esfuerzo absoluto. Poco realista para adolescentes."
+    },
+    {
+      "id": "CTRL_DS_003",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "ausencia_emociones_negativas",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca me he sentido envidioso o celoso de los logros de otras personas.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "2-3",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_1_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Negación de emoción humana universal. Respuesta 1 (nunca) es inverosímil."
+    },
+    {
+      "id": "CTRL_DS_004",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_social",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca he dicho algo negativo sobre otra persona a sus espaldas.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "2-3",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_1_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Conducta social absolutamente perfecta. Poco realista."
+    },
+    {
+      "id": "CTRL_DS_005",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_conductual",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre cumplo con mis responsabilidades a tiempo, sin necesidad de que nadie me recuerde.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "3-4",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Afirmación de responsabilidad absoluta."
+    },
+    {
+      "id": "CTRL_DS_006",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "ausencia_de_errores",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca he cometido un error por descuido o falta de atención en mis estudios.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "2-4",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_1_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Ausencia absoluta de errores. Inverosímil para cualquier estudiante."
+    },
+    {
+      "id": "CTRL_DS_007",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "altruismo_absoluto",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre pongo las necesidades de los demás por encima de las mías propias.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "2-4",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Altruismo absoluto poco realista."
+    },
+    {
+      "id": "CTRL_DS_008",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_honestidad",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca he copiado en un examen, ni siquiera cuando tuve la oportunidad y nadie me veía.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "1-3",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_1_registrar_sin_penalizacion_automatica",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Conducta honesta posible pero con matiz. Se registra sin penalización automática."
+    },
+    {
+      "id": "CTRL_DS_009",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "ausencia_impulsividad",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre pienso detenidamente antes de actuar, nunca tomo decisiones impulsivas.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "3-4",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Control absoluto de impulsos. Poco frecuente en adolescentes."
+    },
+    {
+      "id": "CTRL_DS_010",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_etica",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca he actuado por interés personal cuando podía perjudicar a alguien más.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "2-4",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_1_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Ética perfecta en toda circunstancia. Respuesta 1 es el ideal social absoluto."
+    },
+    {
+      "id": "CTRL_DS_011",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_emocional",
+      "modulo_insercion": "RIASEC",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Nunca me he sentido frustrado o molesto cuando las cosas no salen como espero.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "1",
+      "respuesta_esperada_rango": "2-4",
+      "tiempo_minimo_ms": 2000,
+      "visible_como": "item_normal_RIASEC",
+      "umbral_alerta": "respuesta_1_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Ausencia absoluta de frustración. Emoción universal. Respuesta 1 inverosímil."
+    },
+    {
+      "id": "CTRL_DS_012",
+      "tipo_control": "deseabilidad_social",
+      "subtipo": "perfeccion_social_avanzada",
+      "modulo_insercion": "CHASIDE",
+      "posicion_recomendada": "cualquier_posicion",
+      "formato": "likert_frecuencia_5",
+      "texto": "Siempre escucho con total atención y paciencia a todas las personas que me hablan, sin distraerme nunca.",
+      "opciones_respuesta": {
+        "1": "Nunca",
+        "2": "Pocas veces",
+        "3": "A veces",
+        "4": "Frecuentemente",
+        "5": "Siempre"
+      },
+      "respuesta_sospechosa": "5",
+      "respuesta_esperada_rango": "3-4",
+      "tiempo_minimo_ms": 3000,
+      "visible_como": "item_normal_CHASIDE",
+      "umbral_alerta": "respuesta_5_suma_1_punto_deseabilidad",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Atención perfecta y absoluta. Poco realista para adolescentes."
+    },
+    {
+      "id": "CTRL_CONS_VR_005A",
+      "tipo_control": "consistencia",
+      "subtipo": "original",
+      "par_id": "PAR_VR_05",
+      "modulo_insercion": "DAT_verbal",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "FRÍO es lo contrario de:",
+      "opciones": {
+        "A": "Oscuro",
+        "B": "Caliente",
+        "C": "Seco",
+        "D": "Lento"
+      },
+      "respuesta_correcta": "B",
+      "item_espejo_id": "CTRL_CONS_VR_005B",
+      "logica_validacion": "fallo_en_item_facil_indica_inatención",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_verbal",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Par conceptual con 005B. Mismo conocimiento, distinto ítem. Deben acertarse ambos."
+    },
+    {
+      "id": "CTRL_CONS_VR_005B",
+      "tipo_control": "consistencia",
+      "subtipo": "espejo",
+      "par_id": "PAR_VR_05",
+      "modulo_insercion": "DAT_verbal",
+      "posicion_recomendada": "tercer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "CALIENTE es lo contrario de:",
+      "opciones": {
+        "A": "Brillante",
+        "B": "Rápido",
+        "C": "Frío",
+        "D": "Grande"
+      },
+      "respuesta_correcta": "C",
+      "item_espejo_id": "CTRL_CONS_VR_005A",
+      "logica_validacion": "mismo_calculo_en_contexto_distinto_deben_coincidir",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_verbal",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Espejo conceptual de 005A. Acertar uno y fallar el otro indica inatención selectiva."
+    },
+    {
+      "id": "CTRL_CONS_NR_006A",
+      "tipo_control": "consistencia",
+      "subtipo": "original",
+      "par_id": "PAR_NR_06",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "¿Cuánto es la mitad de 20?",
+      "opciones": {
+        "A": "5",
+        "B": "8",
+        "C": "10",
+        "D": "15"
+      },
+      "respuesta_correcta": "C",
+      "item_espejo_id": "CTRL_CONS_NR_006B",
+      "logica_validacion": "mismo_calculo_diferentes_contextos",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_numerico",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Par con 006B. Mismo cálculo: mitad de 20 = 10."
+    },
+    {
+      "id": "CTRL_CONS_NR_006B",
+      "tipo_control": "consistencia",
+      "subtipo": "espejo",
+      "par_id": "PAR_NR_06",
+      "modulo_insercion": "DAT_numerico",
+      "posicion_recomendada": "tercer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Si tienes 20 caramelos y le das la mitad a un amigo, ¿cuántos te quedan?",
+      "opciones": {
+        "A": "5",
+        "B": "8",
+        "C": "10",
+        "D": "15"
+      },
+      "respuesta_correcta": "C",
+      "item_espejo_id": "CTRL_CONS_NR_006A",
+      "logica_validacion": "mismo_calculo_en_contexto_aplicado",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_numerico",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Mismo cálculo que 006A en contexto aplicado."
+    },
+    {
+      "id": "CTRL_CONS_AR_007A",
+      "tipo_control": "consistencia",
+      "subtipo": "original",
+      "par_id": "PAR_AR_07",
+      "modulo_insercion": "DAT_abstracto",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Serie: círculo, cuadrado, círculo, cuadrado, ___ ¿Qué sigue?",
+      "opciones": {
+        "A": "Triángulo",
+        "B": "Círculo",
+        "C": "Cuadrado",
+        "D": "Rombo"
+      },
+      "respuesta_correcta": "B",
+      "item_espejo_id": "CTRL_CONS_AR_007B",
+      "logica_validacion": "patron_alternancia_mismo_tipo_deben_coincidir",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_abstracto",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Alternancia obvia. Par con 007B: mismo patrón, distintos símbolos."
+    },
+    {
+      "id": "CTRL_CONS_AR_007B",
+      "tipo_control": "consistencia",
+      "subtipo": "espejo",
+      "par_id": "PAR_AR_07",
+      "modulo_insercion": "DAT_abstracto",
+      "posicion_recomendada": "tercer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Serie: estrella, luna, estrella, luna, estrella, ___ ¿Qué sigue?",
+      "opciones": {
+        "A": "Estrella",
+        "B": "Sol",
+        "C": "Luna",
+        "D": "Cometa"
+      },
+      "respuesta_correcta": "C",
+      "item_espejo_id": "CTRL_CONS_AR_007A",
+      "logica_validacion": "mismo_patron_alternancia_con_simbolos_distintos",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_abstracto",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Mismo patrón que 007A. Fallar uno y acertar otro indica inconsistencia."
+    },
+    {
+      "id": "CTRL_CONS_SR_008A",
+      "tipo_control": "consistencia",
+      "subtipo": "original",
+      "par_id": "PAR_SR_08",
+      "modulo_insercion": "DAT_espacial",
+      "posicion_recomendada": "primer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Una flecha apunta hacia arriba (↑). Si la giras 180 grados, apunta hacia:",
+      "opciones": {
+        "A": "Arriba",
+        "B": "La izquierda",
+        "C": "Abajo",
+        "D": "La derecha"
+      },
+      "respuesta_correcta": "C",
+      "item_espejo_id": "CTRL_CONS_SR_008B",
+      "logica_validacion": "misma_operacion_espacial_deben_coincidir",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_espacial",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Rotación 180° básica. Par con 008B en dirección distinta."
+    },
+    {
+      "id": "CTRL_CONS_SR_008B",
+      "tipo_control": "consistencia",
+      "subtipo": "espejo",
+      "par_id": "PAR_SR_08",
+      "modulo_insercion": "DAT_espacial",
+      "posicion_recomendada": "tercer_tercio",
+      "formato": "opcion_multiple",
+      "texto": "Una flecha apunta hacia la izquierda (←). Si la giras 180 grados, apunta hacia:",
+      "opciones": {
+        "A": "Arriba",
+        "B": "La derecha",
+        "C": "Abajo",
+        "D": "La izquierda"
+      },
+      "respuesta_correcta": "B",
+      "item_espejo_id": "CTRL_CONS_SR_008A",
+      "logica_validacion": "mismo_tipo_rotacion_diferente_orientacion",
+      "tiempo_minimo_ms": 5000,
+      "visible_como": "item_normal_DAT_espacial",
+      "validado": false,
+      "fuente": "construccion_original_Physics_2026",
+      "nota": "Misma operación que 008A. Fallar uno y acertar otro sugiere inconsistencia."
+    }
+  ]
+}

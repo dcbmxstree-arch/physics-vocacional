@@ -1,0 +1,16 @@
+item_id,dificultad,tipo,estimulo,opcion_A,opcion_B,opcion_C,opcion_D,respuesta_correcta,regla
+CONTEO_LOW_1,1,conteo,/content/espacial_conteo/conteo_low_1_stim.png,3,1,2,4,C,Total cubos = 2
+CONTEO_LOW_2,1,conteo,/content/espacial_conteo/conteo_low_2_stim.png,4,3,2,1,C,Total cubos = 2
+CONTEO_LOW_3,1,conteo,/content/espacial_conteo/conteo_low_3_stim.png,2,1,4,3,A,Total cubos = 2
+CONTEO_LOW_4,1,conteo,/content/espacial_conteo/conteo_low_4_stim.png,2,3,1,4,A,Total cubos = 2
+CONTEO_LOW_5,1,conteo,/content/espacial_conteo/conteo_low_5_stim.png,4,1,3,2,D,Total cubos = 2
+CONTEO_MED_1,2,conteo,/content/espacial_conteo/conteo_med_1_stim.png,7,8,6,5,C,Total cubos = 6 (incluye ocultos)
+CONTEO_MED_2,2,conteo,/content/espacial_conteo/conteo_med_2_stim.png,8,6,5,7,B,Total cubos = 6 (incluye ocultos)
+CONTEO_MED_3,2,conteo,/content/espacial_conteo/conteo_med_3_stim.png,5,6,7,8,B,Total cubos = 6 (incluye ocultos)
+CONTEO_MED_4,2,conteo,/content/espacial_conteo/conteo_med_4_stim.png,5,6,8,7,B,Total cubos = 6 (incluye ocultos)
+CONTEO_MED_5,2,conteo,/content/espacial_conteo/conteo_med_5_stim.png,5,6,7,8,B,Total cubos = 6 (incluye ocultos)
+CONTEO_HIGH_1,3,conteo,/content/espacial_conteo/conteo_high_1_stim.png,14,12,11,13,B,Total cubos = 12 (estructura con hueco)
+CONTEO_HIGH_2,3,conteo,/content/espacial_conteo/conteo_high_2_stim.png,14,11,12,13,C,Total cubos = 12 (estructura con hueco)
+CONTEO_HIGH_3,3,conteo,/content/espacial_conteo/conteo_high_3_stim.png,11,12,13,14,B,Total cubos = 12 (estructura con hueco)
+CONTEO_HIGH_4,3,conteo,/content/espacial_conteo/conteo_high_4_stim.png,14,11,13,12,D,Total cubos = 12 (estructura con hueco)
+CONTEO_HIGH_5,3,conteo,/content/espacial_conteo/conteo_high_5_stim.png,12,14,11,13,A,Total cubos = 12 (estructura con hueco)

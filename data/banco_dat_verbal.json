@@ -1,0 +1,1222 @@
+{
+  "meta": {
+    "modulo": "DAT",
+    "subprueba": "verbal",
+    "descripcion": "Evaluación de razonamiento verbal avanzado. Incluye analogías, sinónimos, antónimos, discriminación de elementos y comprensión de textos breves. Dificultad calibrada para población universitaria.",
+    "autoria": "Construcción original Instituto Physics, 2026 (versión avanzada)",
+    "derechos": "Uso interno institucional. Ítems originales.",
+    "version_banco": "3.0",
+    "fecha_creacion": "2026-04-09",
+    "total_items": 60,
+    "items_por_aplicacion": 20,
+    "distribucion_dificultad": {
+      "1_baja": 0.2,
+      "2_media": 0.5,
+      "3_alta": 0.3
+    },
+    "tiempo_maximo_subprueba_min": 20,
+    "instrucciones": "En cada pregunta, elige la opción que mejor complete la relación, el sinónimo, el antónimo, el elemento que no pertenece al grupo o que responda correctamente al texto presentado. Trabaja con rapidez pero con cuidado."
+  },
+  "items": [
+    {
+      "id": "DAT_VR_001",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "EROSIÓN es a ROCA como ABRASIÓN es a:",
+      "opciones": {
+        "A": "Tejido",
+        "B": "Metal",
+        "C": "Madera",
+        "D": "Piel"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_002",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "PALIMPSESTO es a MANUSCRITO como ESTRATO es a:",
+      "opciones": {
+        "A": "Roca",
+        "B": "Historia",
+        "C": "Tiempo",
+        "D": "Fósil"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_003",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "HELIOTROPISMO es a LUZ como GEOTROPISMO es a:",
+      "opciones": {
+        "A": "Gravedad",
+        "B": "Tierra",
+        "C": "Agua",
+        "D": "Calor"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_004",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "PERENNE significa lo mismo que:",
+      "opciones": {
+        "A": "Fugaz",
+        "B": "Inmarcesible",
+        "C": "Efímero",
+        "D": "Transitorio"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_005",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "PUSILÁNIME significa lo contrario de:",
+      "opciones": {
+        "A": "Cobarde",
+        "B": "Audaz",
+        "C": "Tímido",
+        "D": "Medroso"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_006",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál de estas palabras NO pertenece al grupo? HOMOLOGÍA, ANALOGÍA, ISOMORFISMO, EQUIVALENCIA, DISCREPANCIA",
+      "opciones": {
+        "A": "Homología",
+        "B": "Analogía",
+        "C": "Isomorfismo",
+        "D": "Discrepancia"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_007",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ANACORETA es a EREMITA como CENOBITA es a:",
+      "opciones": {
+        "A": "Monje",
+        "B": "Monasterio",
+        "C": "Comunidad",
+        "D": "Asceta"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_008",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ADMONICIÓN significa lo mismo que:",
+      "opciones": {
+        "A": "Elogio",
+        "B": "Reprensión",
+        "C": "Consejo",
+        "D": "Aprobación"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_009",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "IGNOMINIA es a HONOR como LETARGO es a:",
+      "opciones": {
+        "A": "Sopor",
+        "B": "Vitalidad",
+        "C": "Sueño",
+        "D": "Inercia"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_010",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? ESTOICO, EPICÚREO, CÍNICO, HEDONISTA, DOGMÁTICO",
+      "opciones": {
+        "A": "Estoico",
+        "B": "Epicúreo",
+        "C": "Hedonista",
+        "D": "Dogmático"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_011",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "SILOGISMO es a RAZONAMIENTO como ALGORITMO es a:",
+      "opciones": {
+        "A": "Procedimiento",
+        "B": "Matemática",
+        "C": "Lógica",
+        "D": "Cálculo"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_012",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ACÉRRIMO significa lo mismo que:",
+      "opciones": {
+        "A": "Tibio",
+        "B": "Vehemente",
+        "C": "Moderado",
+        "D": "Indiferente"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_013",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ONÍRICO es a SUEÑO como LÚGUBRE es a:",
+      "opciones": {
+        "A": "Muerte",
+        "B": "Tristeza",
+        "C": "Oscuridad",
+        "D": "Misterio"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_014",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? FALAZ, CAPCIOSO, SOFISTA, SILOGÍSTICO, ENGAÑOSO",
+      "opciones": {
+        "A": "Falaz",
+        "B": "Capcioso",
+        "C": "Sofista",
+        "D": "Silogístico"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_015",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "DIDÁCTICO es a ENSEÑANZA como PROSELITISTA es a:",
+      "opciones": {
+        "A": "Conversión",
+        "B": "Predicación",
+        "C": "Doctrina",
+        "D": "Religión"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_016",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "INICUO significa lo contrario de:",
+      "opciones": {
+        "A": "Malvado",
+        "B": "Justo",
+        "C": "Perverso",
+        "D": "Injusto"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_017",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "SERENDIPIA es a DESCUBRIMIENTO ACCIDENTAL como REDUCTIO AD ABSURDUM es a:",
+      "opciones": {
+        "A": "Demostración lógica",
+        "B": "Paradoja",
+        "C": "Falacia",
+        "D": "Analogía"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_018",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "¿Cuál NO pertenece? EPISTEME, DOXA, TÉCHNE, PHRÓNESIS, APODÍCTICO",
+      "opciones": {
+        "A": "Episteme",
+        "B": "Doxa",
+        "C": "Téchne",
+        "D": "Apodíctico"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_019",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "SINÉCDOQUE es a METONIMIA como METÁFORA es a:",
+      "opciones": {
+        "A": "Alegoría",
+        "B": "Símil",
+        "C": "Hipérbole",
+        "D": "Ironía"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_020",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "APODÍCTICO significa lo mismo que:",
+      "opciones": {
+        "A": "Probable",
+        "B": "Indudable y demostrable",
+        "C": "Hipotético",
+        "D": "Opinable"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_021",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "Lee el siguiente texto y responde:\n\n«La paradoja de Fermi plantea la aparente contradicción entre las altas estimaciones de probabilidad de existencia de civilizaciones extraterrestres y la ausencia de evidencia observable de las mismas. Entre las múltiples hipótesis propuestas para resolverla, una de las más inquietantes es la del 'Gran Filtro', que sugiere que en algún punto del desarrollo de la vida inteligente existe una barrera casi insalvable que impide su expansión interestelar, y que la humanidad aún podría no haberla superado.»\n\nSegún el pasaje, la hipótesis del 'Gran Filtro' implica que:",
+      "opciones": {
+        "A": "Las civilizaciones extraterrestres nos evitan deliberadamente.",
+        "B": "Es muy probable que la humanidad se autodestruya en el futuro.",
+        "C": "Existe un obstáculo crítico en la evolución de las civilizaciones tecnológicas.",
+        "D": "La vida inteligente es mucho más escasa de lo que se pensaba."
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_022",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "Lee el siguiente texto y responde:\n\n«El 'efecto Dunning-Kruger' describe un sesgo cognitivo por el cual individuos con escasa competencia en un área sobreestiman sus habilidades, mientras que los expertos tienden a subestimarlas. Este fenómeno se atribuye a que la metacognición necesaria para reconocer la propia ineptitud es, paradójicamente, la misma habilidad de la que se carece.»\n\nDel pasaje se infiere que el efecto Dunning-Kruger se debe principalmente a:",
+      "opciones": {
+        "A": "La arrogancia innata de los incompetentes.",
+        "B": "Un déficit en la capacidad de autoevaluación.",
+        "C": "La excesiva modestia de los expertos.",
+        "D": "Una distorsión estadística en las pruebas de habilidad."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_023",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "Lee el siguiente texto y responde:\n\n«En epistemología, el 'trilema de Münchhausen' sostiene que cualquier intento de justificar una afirmación conduce a una de tres opciones insatisfactorias: una regresión infinita, un argumento circular o una interrupción dogmática del razonamiento. Este argumento se utiliza a menudo para cuestionar la posibilidad de un conocimiento absolutamente fundamentado.»\n\n¿Cuál es la idea central del pasaje?",
+      "opciones": {
+        "A": "Todo conocimiento es relativo y subjetivo.",
+        "B": "La justificación última del conocimiento es imposible.",
+        "C": "El dogmatismo es la única vía para alcanzar la verdad.",
+        "D": "La lógica formal conduce inevitablemente a paradojas."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_024",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«La 'navaja de Ockham' es un principio metodológico que, ante dos teorías con igual poder predictivo, prefiere aquella con menos supuestos. Sin embargo, en biología evolutiva, el concepto de 'exaptación' muestra que estructuras complejas pueden surgir para una función y luego ser cooptadas para otra, lo que complica la aplicación simplista de dicho principio, pues una explicación más parsimoniosa podría ocultar la verdadera historia adaptativa.»\n\nEl autor del pasaje sugiere que la navaja de Ockham:",
+      "opciones": {
+        "A": "Es inválida en el ámbito de la biología evolutiva.",
+        "B": "Debe aplicarse con cautela en sistemas con trayectorias históricas complejas.",
+        "C": "Siempre conduce a la explicación correcta en ciencia.",
+        "D": "Es incompatible con la teoría de la evolución."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_025",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«El 'problema difícil de la conciencia' (Chalmers) distingue entre los correlatos neuronales de la experiencia y la cualidad subjetiva del 'ser' esa experiencia. Mientras los primeros son abordables por la neurociencia, lo segundo parece resistirse a una explicación puramente física. Posturas como el panpsiquismo proponen que la conciencia es una propiedad fundamental del universo, tan básica como la masa o la carga eléctrica.»\n\nSegún el pasaje, el panpsiquismo:",
+      "opciones": {
+        "A": "Resuelve definitivamente el problema difícil de la conciencia.",
+        "B": "Considera la conciencia como un epifenómeno sin relevancia causal.",
+        "C": "Plantea la conciencia como un elemento irreducible de la realidad.",
+        "D": "Niega la existencia de correlatos neuronales de la experiencia."
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_026",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "MORDAZ significa lo mismo que:",
+      "opciones": {
+        "A": "Insulso",
+        "B": "Cortante e irónico",
+        "C": "Dulce",
+        "D": "Aburrido"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_027",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "EFÍMERO es a PERENNE como TRANSITORIO es a:",
+      "opciones": {
+        "A": "Temporal",
+        "B": "Eterno",
+        "C": "Breve",
+        "D": "Pasajero"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_028",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? BOTÁNICA, ZOOLOGÍA, MICOLOGÍA, GEOLOGÍA",
+      "opciones": {
+        "A": "Botánica",
+        "B": "Zoología",
+        "C": "Micología",
+        "D": "Geología"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_029",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "DILETANTE significa lo contrario de:",
+      "opciones": {
+        "A": "Aficionado",
+        "B": "Profesional",
+        "C": "Principiante",
+        "D": "Novato"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_030",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ONOMATOPEYA es a SONIDO como IDEOGRAMA es a:",
+      "opciones": {
+        "A": "Letra",
+        "B": "Idea",
+        "C": "Dibujo",
+        "D": "Sílaba"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_031",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? CONVENCIÓN, TRATADO, PACTO, DECRETO, ACUERDO",
+      "opciones": {
+        "A": "Convención",
+        "B": "Tratado",
+        "C": "Pacto",
+        "D": "Decreto"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_032",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ESOTÉRICO significa lo mismo que:",
+      "opciones": {
+        "A": "Público",
+        "B": "Secreto o reservado",
+        "C": "Comprensible",
+        "D": "Exotérico"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_033",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "PROCLIVE significa lo contrario de:",
+      "opciones": {
+        "A": "Inclinado",
+        "B": "Averso",
+        "C": "Tendente",
+        "D": "Propenso"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_034",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "CATALIZADOR es a REACCIÓN como MOTIVADOR es a:",
+      "opciones": {
+        "A": "Obstáculo",
+        "B": "Acción",
+        "C": "Pereza",
+        "D": "Freno"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_035",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? ANALOGÍA, METONIMIA, SINÉCDOQUE, HIPÉRBOLE, ANÁFORA",
+      "opciones": {
+        "A": "Analogía",
+        "B": "Metonimia",
+        "C": "Hipérbole",
+        "D": "Anáfora"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_036",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "SINCRÉTICO significa lo mismo que:",
+      "opciones": {
+        "A": "Fragmentado",
+        "B": "Fusión de elementos diversos",
+        "C": "Puro",
+        "D": "Homogéneo"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_037",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "HEDONISTA es a PLACER como ASCETA es a:",
+      "opciones": {
+        "A": "Dolor",
+        "B": "Abstinencia",
+        "C": "Goce",
+        "D": "Lujo"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_038",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? ELOGIO, ALABANZA, DITIRAMBO, VITUPERIO, LOANZA",
+      "opciones": {
+        "A": "Elogio",
+        "B": "Alabanza",
+        "C": "Ditirambo",
+        "D": "Vituperio"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_039",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "UBICUO significa lo contrario de:",
+      "opciones": {
+        "A": "Omnipresente",
+        "B": "Limitado a un lugar",
+        "C": "Difundido",
+        "D": "Extendido"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_040",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "EXÉGESIS significa lo mismo que:",
+      "opciones": {
+        "A": "Interpretación crítica de textos",
+        "B": "Escritura creativa",
+        "C": "Traducción literal",
+        "D": "Resumen superficial"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_041",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "HEGEMONÍA es a DOMINACIÓN como ANOMIA es a:",
+      "opciones": {
+        "A": "Norma",
+        "B": "Desintegración social",
+        "C": "Poder",
+        "D": "Control"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_042",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "¿Cuál NO pertenece? DOGMATISMO, ESCEPTICISMO, RELATIVISMO, EMPIRISMO, RACIONALISMO",
+      "opciones": {
+        "A": "Dogmatismo",
+        "B": "Escepticismo",
+        "C": "Relativismo",
+        "D": "Empirismo"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_043",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "LACÓNICO significa lo mismo que:",
+      "opciones": {
+        "A": "Locuaz",
+        "B": "Conciso y breve",
+        "C": "Detallista",
+        "D": "Amplio"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_044",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "APÓCRIFO significa lo contrario de:",
+      "opciones": {
+        "A": "Falso",
+        "B": "Auténtico",
+        "C": "Dudoso",
+        "D": "Espurio"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_045",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "ALEGORÍA es a METÁFORA EXTENDIDA como PARÁBOLA es a:",
+      "opciones": {
+        "A": "Fábula",
+        "B": "Enseñanza moral",
+        "C": "Analogía",
+        "D": "Símbolo"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 14000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_046",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«En su ensayo 'Las dos culturas', C.P. Snow lamentaba la creciente brecha de incomunicación entre las ciencias y las humanidades. Argumentaba que los intelectuales humanistas apenas conocían los principios básicos de la termodinámica, mientras que los científicos ignoraban las obras de Shakespeare. Esta dicotomía, sostenía Snow, obstaculizaba la resolución de los problemas más acuciantes de la humanidad.»\n\n¿Cuál es la preocupación central expresada en el pasaje?",
+      "opciones": {
+        "A": "La superioridad intelectual de las ciencias sobre las humanidades.",
+        "B": "La falta de diálogo y entendimiento entre dos ámbitos del saber.",
+        "C": "La necesidad de priorizar la enseñanza de Shakespeare.",
+        "D": "El declive de la educación científica en las escuelas."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_047",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«La falacia del hombre de paja consiste en distorsionar o exagerar el argumento del oponente para hacerlo más fácil de refutar. En lugar de atacar la posición real, se construye una versión caricaturizada ('hombre de paja') y se procede a derribarla, creando la falsa impresión de haber vencido en el debate.»\n\nDe acuerdo con el texto, la falacia del hombre de paja implica:",
+      "opciones": {
+        "A": "Una refutación directa y honesta del argumento contrario.",
+        "B": "La presentación tergiversada del punto de vista rival.",
+        "C": "El uso de metáforas agrícolas en el discurso político.",
+        "D": "La aceptación de premisas falsas como verdaderas."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_048",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«La hipótesis Sapir-Whorf, en su versión fuerte, postula que el lenguaje determina por completo el pensamiento, de modo que los hablantes de lenguas diferentes perciben el mundo de maneras inconmensurables. Sin embargo, investigaciones posteriores han matizado esta postura, mostrando que, si bien el lenguaje puede influir en ciertos procesos cognitivos (como la percepción del color o del tiempo), no constituye una prisión mental insalvable.»\n\nSegún el pasaje, la versión fuerte de la hipótesis Sapir-Whorf es considerada actualmente como:",
+      "opciones": {
+        "A": "Ampliamente aceptada por la comunidad científica.",
+        "B": "Demasiado radical y necesitada de matices.",
+        "C": "Refutada completamente por la evidencia empírica.",
+        "D": "Válida solo para lenguas indoeuropeas."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_049",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«El 'teorema de la imposibilidad de Arrow' demuestra que, bajo ciertas condiciones razonables, ningún sistema de votación puede agregar las preferencias individuales en una decisión colectiva coherente sin caer en una dictadura o en inconsistencias lógicas. Este resultado tiene profundas implicaciones para la teoría de la elección social y la democracia misma.»\n\n¿Cuál es la conclusión principal del teorema de Arrow según el pasaje?",
+      "opciones": {
+        "A": "La democracia es el mejor sistema político posible.",
+        "B": "Todo sistema de votación es inherentemente defectuoso.",
+        "C": "Es imposible diseñar un sistema de votación perfectamente justo y racional.",
+        "D": "Las dictaduras son más eficientes que las democracias."
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_050",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«El concepto de 'deconstrucción', asociado al filósofo Jacques Derrida, no consiste en destruir un texto, sino en analizar sus supuestos ocultos, sus oposiciones binarias jerárquicas (como habla/escritura, naturaleza/cultura) y mostrar cómo estos se socavan a sí mismos desde dentro del propio discurso. Es, en esencia, una lectura atenta a los márgenes y a lo no dicho.»\n\nSegún el texto, la deconstrucción busca principalmente:",
+      "opciones": {
+        "A": "Demoler los textos literarios para mostrar su falta de valor.",
+        "B": "Exponer las tensiones y contradicciones internas de un discurso.",
+        "C": "Reafirmar las jerarquías tradicionales del pensamiento occidental.",
+        "D": "Simplificar los textos filosóficos para hacerlos accesibles."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 55000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_051",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "INTRANSIGENTE significa lo contrario de:",
+      "opciones": {
+        "A": "Flexible",
+        "B": "Firme",
+        "C": "Obstinado",
+        "D": "Rígido"
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_052",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "ALTRUISTA significa lo mismo que:",
+      "opciones": {
+        "A": "Egoísta",
+        "B": "Generoso",
+        "C": "Individualista",
+        "D": "Ambicioso"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_053",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? CAUSA, EFECTO, CONDICIÓN, HIPÓTESIS, COROLARIO",
+      "opciones": {
+        "A": "Causa",
+        "B": "Efecto",
+        "C": "Hipótesis",
+        "D": "Corolario"
+      },
+      "respuesta_correcta": "C",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_054",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "CARDIÓLOGO es a CORAZÓN como NEFRÓLOGO es a:",
+      "opciones": {
+        "A": "Hígado",
+        "B": "Riñón",
+        "C": "Pulmón",
+        "D": "Cerebro"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_055",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "VACILAR significa lo contrario de:",
+      "opciones": {
+        "A": "Titubear",
+        "B": "Decidirse",
+        "C": "Dudar",
+        "D": "Hesitar"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_056",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "RETICENTE significa lo mismo que:",
+      "opciones": {
+        "A": "Comunicativo",
+        "B": "Reservado",
+        "C": "Elocuente",
+        "D": "Locuaz"
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_057",
+      "subprueba": "verbal",
+      "dificultad": 2,
+      "texto": "¿Cuál NO pertenece? TESIS, ANTÍTESIS, SÍNTESIS, PARÁFRASIS",
+      "opciones": {
+        "A": "Tesis",
+        "B": "Antítesis",
+        "C": "Síntesis",
+        "D": "Paráfrasis"
+      },
+      "respuesta_correcta": "D",
+      "tiempo_minimo_ms": 10000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_058",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«La 'navaja de Hume' es un principio filosófico que establece que no se debe aceptar una afirmación como verdadera a menos que esté respaldada por la experiencia o por la razón. Este principio es fundamental para el empirismo y el escepticismo científico.»\n\n¿Qué implica la navaja de Hume?",
+      "opciones": {
+        "A": "Solo se debe creer lo que es evidente por los sentidos o la lógica.",
+        "B": "Las creencias religiosas son irracionales.",
+        "C": "Todo conocimiento es imposible.",
+        "D": "La razón es la única fuente de conocimiento."
+      },
+      "respuesta_correcta": "A",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_059",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«El 'sesgo de confirmación' es la tendencia a buscar, interpretar y recordar información que confirme las propias creencias preexistentes, mientras se ignora o desestima aquella que las contradice. Es uno de los sesgos cognitivos más robustos y ubicuos, y juega un papel crucial en la polarización política y en la resistencia a cambiar de opinión.»\n\nSegún el pasaje, el sesgo de confirmación:",
+      "opciones": {
+        "A": "Es una estrategia racional para procesar información.",
+        "B": "Refuerza las convicciones previas al filtrar la evidencia.",
+        "C": "Afecta solo a personas con poca educación.",
+        "D": "Es fácilmente corregible mediante la reflexión."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    },
+    {
+      "id": "DAT_VR_060",
+      "subprueba": "verbal",
+      "dificultad": 3,
+      "texto": "Lee el siguiente texto y responde:\n\n«El 'dilema del erizo', formulado por Schopenhauer, describe la situación de un grupo de erizos que, para protegerse del frío, buscan acercarse, pero al hacerlo se hieren mutuamente con sus púas, viéndose obligados a alejarse hasta encontrar una distancia óptima que les permita cierto calor sin daño. La metáfora se aplica a las relaciones humanas, donde la intimidad conlleva el riesgo de conflicto y vulnerabilidad.»\n\n¿Qué representa la 'distancia óptima' en el contexto de las relaciones humanas según el texto?",
+      "opciones": {
+        "A": "La completa soledad e independencia.",
+        "B": "Un equilibrio entre cercanía afectiva y respeto por los límites personales.",
+        "C": "La fusión total con el otro sin consecuencias negativas.",
+        "D": "La evitación absoluta del contacto social."
+      },
+      "respuesta_correcta": "B",
+      "tiempo_minimo_ms": 45000,
+      "puntaje": 1,
+      "validado": false,
+      "n_aplicaciones": 0,
+      "p_dificultad": null,
+      "r_discriminacion": null,
+      "fuente": "construccion_original_Physics_2026_v3"
+    }
+  ]
+}
