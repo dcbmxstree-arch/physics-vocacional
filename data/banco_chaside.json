@@ -4,7 +4,7 @@
     "descripcion": "Inventario de intereses vocacionales por areas profesionales. Mide el nivel de interes del estudiante en 28 areas de desempeno profesional. Items de construccion original para uso institucional del Instituto Physics, Quito, Ecuador.",
     "autoria": "Construccion original Instituto Physics, 2026",
     "derechos": "Uso interno institucional. Items originales no derivados de instrumentos protegidos. Inspirado en la estructura de 28 areas vocacionales documentada en literatura psicometrica de acceso abierto.",
-    "version_banco": "1.0",
+    "version_banco": "1.2",
     "fecha_creacion": "2026-04-07",
     "total_items": 196,
     "total_areas": 28,
@@ -12,118 +12,34 @@
     "items_por_area_aplicacion": 4,
     "items_por_aplicacion": 112,
     "areas": {
-      "C": {
-        "nombre": "Ciencias Biologicas y de la Salud",
-        "descripcion": "Interes por organismos vivos, salud humana, medicina y ciencias naturales"
-      },
-      "H": {
-        "nombre": "Humanidades y Ciencias Sociales",
-        "descripcion": "Interes por historia, filosofia, sociologia, antropologia y cultura"
-      },
-      "A": {
-        "nombre": "Administracion y Gestion Empresarial",
-        "descripcion": "Interes por organizacion, gestion de recursos y direccion de empresas"
-      },
-      "S": {
-        "nombre": "Servicios Sociales y Comunitarios",
-        "descripcion": "Interes por ayudar, orientar y apoyar a personas y comunidades"
-      },
-      "I": {
-        "nombre": "Ingenieria y Tecnologia",
-        "descripcion": "Interes por diseno, construccion y aplicacion de sistemas tecnicos"
-      },
-      "D": {
-        "nombre": "Derecho y Ciencias Juridicas",
-        "descripcion": "Interes por leyes, justicia, defensa y normativa social"
-      },
-      "E": {
-        "nombre": "Educacion y Pedagogia",
-        "descripcion": "Interes por ensenanza, formacion y desarrollo de habilidades en otros"
-      },
-      "AR": {
-        "nombre": "Arte y Expresion Creativa",
-        "descripcion": "Interes por creacion artistica, diseno y expresion estetica"
-      },
-      "F": {
-        "nombre": "Finanzas y Economia",
-        "descripcion": "Interes por mercados, inversiones, contabilidad y analisis economico"
-      },
-      "CO": {
-        "nombre": "Comunicacion y Medios",
-        "descripcion": "Interes por periodismo, publicidad, relaciones publicas y medios digitales"
-      },
-      "IN": {
-        "nombre": "Informatica y Sistemas",
-        "descripcion": "Interes por programacion, redes, inteligencia artificial y software"
-      },
-      "AM": {
-        "nombre": "Ambiente y Recursos Naturales",
-        "descripcion": "Interes por ecologia, conservacion ambiental y sostenibilidad"
-      },
-      "AG": {
-        "nombre": "Agropecuaria y Agroindustria",
-        "descripcion": "Interes por produccion agricola, ganadera y procesamiento de alimentos"
-      },
-      "AR2": {
-        "nombre": "Arquitectura y Urbanismo",
-        "descripcion": "Interes por diseno de espacios, planificacion urbana y construccion"
-      },
-      "PS": {
-        "nombre": "Psicologia y Salud Mental",
-        "descripcion": "Interes por la conducta humana, bienestar emocional y terapia"
-      },
-      "MT": {
-        "nombre": "Matematicas y Estadistica",
-        "descripcion": "Interes por razonamiento cuantitativo, modelado y analisis de datos"
-      },
-      "FI": {
-        "nombre": "Fisica y Ciencias Exactas",
-        "descripcion": "Interes por fenomenos fisicos, quimica y ciencias fundamentales"
-      },
-      "TU": {
-        "nombre": "Turismo y Hoteleria",
-        "descripcion": "Interes por viajes, gastronomia, atencion al cliente y gestion hotelera"
-      },
-      "DE": {
-        "nombre": "Deporte y Cultura Fisica",
-        "descripcion": "Interes por entrenamiento, rendimiento deportivo y salud fisica"
-      },
-      "MI": {
-        "nombre": "Militar y Seguridad",
-        "descripcion": "Interes por defensa, orden publico, disciplina y seguridad nacional"
-      },
-      "RE": {
-        "nombre": "Religion y Filosofia",
-        "descripcion": "Interes por espiritualidad, etica, pensamiento critico y trascendencia"
-      },
-      "MU": {
-        "nombre": "Musica y Artes Escenicas",
-        "descripcion": "Interes por interpretacion musical, teatro y artes performativas"
-      },
-      "SA": {
-        "nombre": "Salud y Enfermeria",
-        "descripcion": "Interes por cuidado de pacientes, procedimientos clinicos y salud publica"
-      },
-      "OD": {
-        "nombre": "Odontologia y Salud Oral",
-        "descripcion": "Interes por salud bucodental, tratamientos dentales y cirugia oral"
-      },
-      "VE": {
-        "nombre": "Veterinaria y Zootecnia",
-        "descripcion": "Interes por salud animal, crianza y medicina veterinaria"
-      },
-      "NU": {
-        "nombre": "Nutricion y Gastronomia",
-        "descripcion": "Interes por alimentacion, cocina, dietetica y ciencias de los alimentos"
-      },
-      "TR": {
-        "nombre": "Transporte y Logistica",
-        "descripcion": "Interes por cadenas de suministro, distribucion y movilidad"
-      },
-      "MK": {
-        "nombre": "Marketing y Comercio",
-        "descripcion": "Interes por ventas, mercadeo, comercio internacional y estrategia comercial"
-      }
+      "C": { "nombre": "Ciencias Biologicas y de la Salud", "descripcion": "Interes por organismos vivos, salud humana, medicina y ciencias naturales" },
+      "H": { "nombre": "Humanidades y Ciencias Sociales", "descripcion": "Interes por historia, filosofia, sociologia, antropologia y cultura" },
+      "A": { "nombre": "Administracion y Gestion Empresarial", "descripcion": "Interes por organizacion, gestion de recursos y direccion de empresas" },
+      "S": { "nombre": "Servicios Sociales y Comunitarios", "descripcion": "Interes por ayudar, orientar y apoyar a personas y comunidades" },
+      "I": { "nombre": "Ingenieria y Tecnologia", "descripcion": "Interes por diseno, construccion y aplicacion de sistemas tecnicos" },
+      "D": { "nombre": "Derecho y Ciencias Juridicas", "descripcion": "Interes por leyes, justicia, defensa y normativa social" },
+      "E": { "nombre": "Educacion y Pedagogia", "descripcion": "Interes por ensenanza, formacion y desarrollo de habilidades en otros" },
+      "AR": { "nombre": "Arte y Expresion Creativa", "descripcion": "Interes por creacion artistica, diseno y expresion estetica" },
+      "F": { "nombre": "Finanzas y Economia", "descripcion": "Interes por mercados, inversiones, contabilidad y analisis economico" },
+      "CO": { "nombre": "Comunicacion y Medios", "descripcion": "Interes por periodismo, publicidad, relaciones publicas y medios digitales" },
+      "IN": { "nombre": "Informatica y Sistemas", "descripcion": "Interes por programacion, redes, inteligencia artificial y software" },
+      "AM": { "nombre": "Ambiente y Recursos Naturales", "descripcion": "Interes por ecologia, conservacion ambiental y sostenibilidad" },
+      "AG": { "nombre": "Agropecuaria y Agroindustria", "descripcion": "Interes por produccion agricola, ganadera y procesamiento de alimentos" },
+      "AR2": { "nombre": "Arquitectura y Urbanismo", "descripcion": "Interes por diseno de espacios, planificacion urbana y construccion" },
+      "PS": { "nombre": "Psicologia y Salud Mental", "descripcion": "Interes por la conducta humana, bienestar emocional y terapia" },
+      "MT": { "nombre": "Matematicas y Estadistica", "descripcion": "Interes por razonamiento cuantitativo, modelado y analisis de datos" },
+      "FI": { "nombre": "Fisica y Ciencias Exactas", "descripcion": "Interes por fenomenos fisicos, quimica y ciencias fundamentales" },
+      "TU": { "nombre": "Turismo y Hoteleria", "descripcion": "Interes por viajes, gastronomia, atencion al cliente y gestion hotelera" },
+      "DE": { "nombre": "Deporte y Cultura Fisica", "descripcion": "Interes por entrenamiento, rendimiento deportivo y salud fisica" },
+      "MI": { "nombre": "Militar y Seguridad", "descripcion": "Interes por defensa, orden publico, disciplina y seguridad nacional" },
+      "RE": { "nombre": "Religion y Filosofia", "descripcion": "Interes por espiritualidad, etica, pensamiento critico y trascendencia" },
+      "MU": { "nombre": "Musica y Artes Escenicas", "descripcion": "Interes por interpretacion musical, teatro y artes performativas" },
+      "SA": { "nombre": "Salud y Enfermeria", "descripcion": "Interes por cuidado de pacientes, procedimientos clinicos y salud publica" },
+      "OD": { "nombre": "Odontologia y Salud Oral", "descripcion": "Interes por salud bucodental, tratamientos dentales y cirugia oral" },
+      "VE": { "nombre": "Veterinaria y Zootecnia", "descripcion": "Interes por salud animal, crianza y medicina veterinaria" },
+      "NU": { "nombre": "Nutricion y Gastronomia", "descripcion": "Interes por alimentacion, cocina, dietetica y ciencias de los alimentos" },
+      "TR": { "nombre": "Transporte y Logistica", "descripcion": "Interes por cadenas de suministro, distribucion y movilidad" },
+      "MK": { "nombre": "Marketing y Comercio", "descripcion": "Interes por ventas, mercadeo, comercio internacional y estrategia comercial" }
     },
     "tipo_respuesta": "likert_5",
     "opciones_respuesta": {
@@ -144,7 +60,8 @@
       "fecha": "2026-04-17",
       "items_corregidos": 127,
       "version": "1.1"
-    }
+    },
+    "nota_modificacion": "Items anteriormente invertidos (_005) han sido reformulados como preguntas directas de interes el 2026-04-20. Se elimina la necesidad de inversion numerica."
   },
   "items": [
     {
@@ -207,8 +124,8 @@
       "id": "CHS_C_005",
       "area": "C",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas relacionados con medicina o biología me resultan aburridos o poco atractivos.",
+      "invertido": false,
+      "texto": "Me interesa leer, conversar o informarme sobre temas de medicina, biología o funcionamiento del cuerpo humano.",
       "par_consistencia": "CHS_C_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -305,8 +222,8 @@
       "id": "CHS_H_005",
       "area": "H",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Prefiero evitar discusiones sobre historia, filosofía o ciencias sociales.",
+      "invertido": false,
+      "texto": "Me interesa participar en conversaciones o debates sobre historia, filosofía o temas sociales.",
       "par_consistencia": "CHS_H_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -403,8 +320,8 @@
       "id": "CHS_A_005",
       "area": "A",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Prefiero no tener responsabilidades de organización o gestión de equipos.",
+      "invertido": false,
+      "texto": "Me interesa asumir tareas que impliquen coordinar personas, recursos o planificar el trabajo de un equipo.",
       "par_consistencia": "CHS_A_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -501,8 +418,8 @@
       "id": "CHS_S_005",
       "area": "S",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Prefiero no involucrarme en actividades de apoyo social o trabajo comunitario.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades que requieran ayudar directamente a comunidades o personas en situación vulnerable.",
       "par_consistencia": "CHS_S_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -599,8 +516,8 @@
       "id": "CHS_I_005",
       "area": "I",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los proyectos técnicos o de ingeniería me resultan poco interesantes o muy complejos.",
+      "invertido": false,
+      "texto": "Me interesa involucrarme en proyectos que impliquen cálculos técnicos, diseño de máquinas o construcción de sistemas complejos.",
       "par_consistencia": "CHS_I_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -697,8 +614,8 @@
       "id": "CHS_D_005",
       "area": "D",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas relacionados con leyes y justicia me resultan poco interesantes o muy complicados.",
+      "invertido": false,
+      "texto": "Me interesa participar en discusiones o análisis sobre leyes, normativas o procedimientos judiciales.",
       "par_consistencia": "CHS_D_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -795,8 +712,8 @@
       "id": "CHS_E_005",
       "area": "E",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Prefiero no tener que explicar ni enseniar nada a otras personas.",
+      "invertido": false,
+      "texto": "Me interesa participar en situaciones en las que tenga que explicar, instruir o facilitar el aprendizaje de otros.",
       "par_consistencia": "CHS_E_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -893,8 +810,8 @@
       "id": "CHS_AR_005",
       "area": "AR",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las actividades artísticas o creativas me generan poco interes o incomodidad.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades que requieran crear, dibujar, diseñar o expresarme artísticamente.",
       "par_consistencia": "CHS_AR_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -991,8 +908,8 @@
       "id": "CHS_F_005",
       "area": "F",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas de economia y finanzas me resultan aburridos o demasiado técnicos.",
+      "invertido": false,
+      "texto": "Me interesa analizar información económica, estados financieros o noticias sobre mercados e inversiones.",
       "par_consistencia": "CHS_F_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1089,8 +1006,8 @@
       "id": "CHS_CO_005",
       "area": "CO",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Producir o consumir contenidos de medios de comunicación me genera poco interes.",
+      "invertido": false,
+      "texto": "Me interesa participar en tareas que impliquen redactar para medios, crear contenido público o analizar estrategias de comunicación.",
       "par_consistencia": "CHS_CO_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1187,8 +1104,8 @@
       "id": "CHS_IN_005",
       "area": "IN",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "La programación y los sistemas informaticos me resultan confusos o poco interesantes.",
+      "invertido": false,
+      "texto": "Me interesa participar en tareas que requieran programar, usar código o configurar sistemas informáticos.",
       "par_consistencia": "CHS_IN_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1285,8 +1202,8 @@
       "id": "CHS_AM_005",
       "area": "AM",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas de ecología o medio ambiente me generan poco interes o motivacion.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades relacionadas con conservación ambiental, ecología o sostenibilidad.",
       "par_consistencia": "CHS_AM_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1383,8 +1300,8 @@
       "id": "CHS_AG_005",
       "area": "AG",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las actividades agrícolas o agropecuarias me resultan poco atractivas o muy rusticas.",
+      "invertido": false,
+      "texto": "Me interesa participar en trabajos que tengan que ver con cultivos, crianza de animales o procesos agroindustriales.",
       "par_consistencia": "CHS_AG_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1481,8 +1398,8 @@
       "id": "CHS_AR2_005",
       "area": "AR2",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "El diseño arquitectónico o la planificación urbana me resultan poco interesantes.",
+      "invertido": false,
+      "texto": "Me interesa involucrarme en proyectos de diseño de edificios, espacios públicos o planificación de ciudades.",
       "par_consistencia": "CHS_AR2_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1579,8 +1496,8 @@
       "id": "CHS_PS_005",
       "area": "PS",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas relacionados con psicología o salud mental me generan indiferencia o incomodidad.",
+      "invertido": false,
+      "texto": "Me interesa analizar el comportamiento humano, las emociones y los temas de salud mental.",
       "par_consistencia": "CHS_PS_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1677,8 +1594,8 @@
       "id": "CHS_MT_005",
       "area": "MT",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las matemáticas y la estadística me resultan difíciles y poco motivadoras.",
+      "invertido": false,
+      "texto": "Me interesa realizar tareas que requieran cálculos matemáticos complejos, análisis de datos o razonamiento estadístico.",
       "par_consistencia": "CHS_MT_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1775,8 +1692,8 @@
       "id": "CHS_FI_005",
       "area": "FI",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas de física o química me resultan incomprensibles y poco atractivos.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades que impliquen experimentos, fórmulas físicas o análisis de fenómenos químicos.",
       "par_consistencia": "CHS_FI_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1873,8 +1790,8 @@
       "id": "CHS_TU_005",
       "area": "TU",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las actividades de atención al cliente o turismo me resultan poco motivadoras.",
+      "invertido": false,
+      "texto": "Me interesa realizar trabajos que requieran atender directamente al público, planificar viajes o gestionar servicios hoteleros.",
       "par_consistencia": "CHS_TU_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -1971,8 +1888,8 @@
       "id": "CHS_DE_005",
       "area": "DE",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las actividades deportivas o de cultura física me resultan poco atractivas o agotadoras.",
+      "invertido": false,
+      "texto": "Me interesa participar en entrenamientos físicos, prácticas deportivas o programas de acondicionamiento corporal.",
       "par_consistencia": "CHS_DE_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2069,8 +1986,8 @@
       "id": "CHS_MI_005",
       "area": "MI",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los ambientes militares o de seguridad me resultan poco atractivos o demasiado rigidos.",
+      "invertido": false,
+      "texto": "Me interesa trabajar en entornos de alta disciplina jerárquica, operaciones de seguridad o actividades de defensa nacional.",
       "par_consistencia": "CHS_MI_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2167,8 +2084,8 @@
       "id": "CHS_RE_005",
       "area": "RE",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas religiosos o filosoficos me generan desinteres o sensacion de inutilidad práctica.",
+      "invertido": false,
+      "texto": "Me interesa reflexionar y debatir sobre el sentido de la vida, la ética, la espiritualidad o las creencias religiosas.",
       "par_consistencia": "CHS_RE_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2265,8 +2182,8 @@
       "id": "CHS_MU_005",
       "area": "MU",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "La música y las artes escenicas me generan poco interes como opcion profesional.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades musicales, teatrales o de interpretación escénica.",
       "par_consistencia": "CHS_MU_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2363,8 +2280,8 @@
       "id": "CHS_SA_005",
       "area": "SA",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "El contacto directo con pacientes o entornos clinicos me genera incomodidad o poco interes.",
+      "invertido": false,
+      "texto": "Me interesa participar en situaciones que requieran cuidar enfermos, asistir en procedimientos clínicos o estar en hospitales.",
       "par_consistencia": "CHS_SA_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2461,8 +2378,8 @@
       "id": "CHS_OD_005",
       "area": "OD",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los tratamientos dentales o la salud oral me resultan poco atractivos como campo profesional.",
+      "invertido": false,
+      "texto": "Me interesa realizar trabajos que impliquen manipulación dentro de la boca, procedimientos dentales o atención odontológica.",
       "par_consistencia": "CHS_OD_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2559,8 +2476,8 @@
       "id": "CHS_VE_005",
       "area": "VE",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "El cuidado o tratamiento de animales me genera poco interes o incomodidad.",
+      "invertido": false,
+      "texto": "Me interesa participar en tareas que requieran examinar, curar o manejar animales (domésticos o de granja).",
       "par_consistencia": "CHS_VE_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2657,8 +2574,8 @@
       "id": "CHS_NU_005",
       "area": "NU",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Los temas de nutricion o gastronomia me generan poco interes como opcion profesional.",
+      "invertido": false,
+      "texto": "Me interesa cocinar, planificar dietas o analizar el valor nutricional de los alimentos.",
       "par_consistencia": "CHS_NU_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2755,8 +2672,8 @@
       "id": "CHS_TR_005",
       "area": "TR",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "La logistica y el transporte me resultan poco atractivos o demasiado operativos.",
+      "invertido": false,
+      "texto": "Me interesa planificar rutas, gestionar envíos o coordinar cadenas de distribución y almacenes.",
       "par_consistencia": "CHS_TR_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
@@ -2853,8 +2770,8 @@
       "id": "CHS_MK_005",
       "area": "MK",
       "dificultad": 1,
-      "invertido": true,
-      "texto": "Las ventas, el mercadeo y el comercio me generan poco interes o motivacion.",
+      "invertido": false,
+      "texto": "Me interesa participar en actividades que impliquen vender, convencer clientes o diseñar campañas comerciales.",
       "par_consistencia": "CHS_MK_001",
       "tiempo_minimo_ms": 3000,
       "validado": false,
